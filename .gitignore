@@ -1,0 +1,30 @@
+# Code Composer Studio
+Debug/
+Release/
+CCS/Debug/
+CCS/Release/
+*.out
+*.map
+*.hex
+*.bin
+*.obj
+*.d
+*.mk
+*.cmd.gen
+*.ccsproject
+
+# Firmware updater artifacts
+Firmware_Updater/build/
+Firmware_Updater/*.exe
+
+# Python
+__pycache__/
+*.pyc
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
